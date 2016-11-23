@@ -1,1 +1,1 @@
-Welcome to the Harmonikit-examples wiki!
+![Harmonikit - main page](https://github.com/bjglover/Harmonikit-examples/blob/master/pics/Harmonikit%20Page%201.jpg?raw=true)
