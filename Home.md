@@ -4,7 +4,7 @@ Here are some notes I put together after playing around with Harmonikit. It's me
 
 Harmonikit uses [Additive synthesis](https://en.wikipedia.org/wiki/Additive_synthesis). At the top of the interface is a graph showing different harmonics which can be included by selecting from the row of buttons beneath. The choice of harmonics is the main factor in shaping the sound.
 
-Instead of the common [ADSR](https://en.wikipedia.org/wiki/Synthesizer#Attack_Decay_Sustain_Release_.28ADSR.29_envelope)four-stage envlope, the "Master" section of Harmonikit offers a six-stage design, with an initial "Delay" stage before the note begins and a "Fade" stage before the release.
+Instead of the common [ADSR](https://en.wikipedia.org/wiki/Synthesizer#Attack_Decay_Sustain_Release_.28ADSR.29_envelope) four-stage envlope, the "Master" section of Harmonikit offers a six-stage design, with an initial "Delay" stage before the note begins and a "Fade" stage before the release.
 
 The tabs above the harmonics graph allow you to set these parameters individually for each harmonic. Different harmonics can come in at different times and levels, changing the timbre of the sound as it plays.
 
