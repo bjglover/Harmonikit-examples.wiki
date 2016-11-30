@@ -10,5 +10,6 @@ The tabs above the harmonics graph allow you to set these parameters individuall
 
 The "Res" section allows you to enable up to four points of resonance, each with a definable frequency, width and gain. The best way to explore these is to trigger a sustaining note and "sweep" the frequency control to find the band you want to boost before fine-tuning it. Freq sets the centre frequency for the effect, Width controls how broadly the surrounding range of frequencies is affected, and Gain controls the strength of the effect.
 
-The "LFO" (Low Frequency Oscillator) section allows you to add effects like vibrato.
+The "LFO" (Low Frequency Oscillator) section controls vibrato. "Rate" and "Freqscale" combine to set the speed, while "Depth" controls the strength of the effect. The "Ramp" control allows you to add an upward or downward drift over the duration of the note. 
 
+The "Freq" section allows you to add a swoop to the pitch at the start of the note. For instance, you could drag "Init" to the right and "Freq" to the left. The note will start at a higher pitch set by "Init", glide down to a lower pitch set by "Freq", then climb back up to the actual note. The speed at which it glides between the three points is set by "Rate" and "Return".
